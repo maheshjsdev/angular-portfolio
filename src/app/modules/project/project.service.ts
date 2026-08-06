@@ -26,9 +26,9 @@ export class ProjectService {
     },
     {
       id: 4,
-      proName: 'Himalayan Upchar kendra',
+      proName: 'Uttarakhand Upchar kendra',
       build: 'HTML, Tailwind CSS, NextJS',
-      path: 'https://himalayanupcharkendra.com',
+      path: 'https://www.uttarakhandupcharkendra.com',
     },
     {
       id: 5,
